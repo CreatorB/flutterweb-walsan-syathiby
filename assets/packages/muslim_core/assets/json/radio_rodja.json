@@ -1,0 +1,68 @@
+{
+  "frequencies": [
+    { "city": "Jabodetabek", "frequency": "756", "type": "am" },
+    { "city": "Berau", "frequency": "107.7", "type": "fm" },
+    { "city": "Bontang", "frequency": "107.9", "type": "fm" },
+    { "city": "Kendari", "frequency": "91.1", "type": "fm" },
+    { "city": "Lampung", "frequency": "101.0", "type": "fm" },
+    { "city": "Medan", "frequency": "107.8", "type": "fm" },
+    { "city": "Pontianak", "frequency": "107.7", "type": "fm" },
+    { "city": "Samarinda", "frequency": "89.5", "type": "fm" },
+    { "city": "Tanjung Pinang", "frequency": "88.8", "type": "fm" },
+    { "city": "Cilacap - Gema Madinah", "frequency": "88.2", "type": "fm" },
+    { "city": "Pekanbaru - Hidayah", "frequency": "101.6", "type": "fm" },
+    { "city": "Malang - Al-Umm", "frequency": "107.8", "type": "fm" },
+    { "city": "Samarinda - Idzaatul Khair", "frequency": "89.3", "type": "fm" },
+    { "city": "Surabaya - Al-Iman", "frequency": "94.6", "type": "fm" },
+    { "city": "Tasikmalaya - Al-Madinah", "frequency": "104.1", "type": "fm" },
+    { "city": "Salatiga - Bass", "frequency": "105.9", "type": "fm" },
+    { "city": "Madiun - Kita", "frequency": "93.0", "type": "fm" },
+    { "city": "Banyuwangi - Al-Hikmah", "frequency": "99.7", "type": "fm" },
+    { "city": "Semarang - Nurussunnah", "frequency": "99.4", "type": "fm" },
+    { "city": "Bandung - An-Najiyah", "frequency": "105.3", "type": "fm" },
+    { "city": "Yogyakarta - Muslim", "frequency": "107.7", "type": "fm" },
+    { "city": "Purwokerto - Al-Atsary", "frequency": "107.9", "type": "fm" },
+    { "city": "Cianjur - Al-Bayan", "frequency": "107.8", "type": "fm" },
+    { "city": "Aceh - Ash-Shihah", "frequency": "88.4", "type": "fm" },
+    { "city": "Manggar - BASS", "frequency": "96.5", "type": "fm" },
+    { "city": "Surabaya - Suara Al-Iman", "frequency": "954", "type": "am" },
+    { "city": "Madiun - Mediss", "frequency": "104.3", "type": "fm" },
+    { "city": "Sentul - RIS", "frequency": "107.9", "type": "fm" },
+    { "city": "Cilacap - Sapa", "frequency": "92.2", "type": "fm" },
+    { "city": "Blora - Al-Sunnah", "frequency": "99.1", "type": "fm" },
+    { "city": "Cirebon - Ad-Dia", "frequency": "88.5", "type": "fm" },
+    { "city": "Lombok - Assunah", "frequency": "97.2", "type": "fm" },
+    { "city": "Makassar - Gema Al-Sunnah", "frequency": "102.3", "type": "fm" },
+    { "city": "Sukoharjo - Al-Ukhuwah", "frequency": "98.8", "type": "fm" },
+    { "city": "Tanah Grogot - Manhajul Anbiya", "frequency": "99.9", "type": "fm" },
+    { "city": "Balikpapan - Khairu Ummah", "frequency": "107.7", "type": "fm" },
+    { "city": "Deli Serdang - Al-Hijrah", "frequency": "101.8", "type": "fm" }
+  ],
+  "streams": [
+    {
+      "city": "Radio Rodja Streaming",
+      "frequency": "High Quality",
+      "type": "fm",
+      "streamUrl": "https://radioislamindonesia.com/rodja.mp3"
+    },
+    {
+      "city": "Radio Rodja Streaming",
+      "frequency": "Low Quality",
+      "type": "fm",
+      "streamUrl": "https://radioislamindonesia.com/rodja-low.mp3"
+    },
+    {
+      "city": "Internasional Streaming",
+      "frequency": "Internasional High",
+      "type": "fm",
+      "streamUrl": "https://live2.radiorodja.com/rodja.mp3"
+    },
+    {
+      "city": "Internasional Streaming",
+      "frequency": "Internasional Low",
+      "type": "fm",
+      "streamUrl": "https://live2.radiorodja.com/rodja-low.mp3"
+    }
+  ],
+  "tvUrl": "https://rodja.tv/live/"
+}
