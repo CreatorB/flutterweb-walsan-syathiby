@@ -14,6 +14,7 @@
     Header set Pragma "no-cache"
     Header set Expires "0"
   </FilesMatch>
+
 </IfModule>
 
 # ==========================================================
@@ -22,8 +23,10 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
-  # Redirect HTTP ke HTTPS
-  RewriteCond %{HTTPS} off
+  # Redirect HTTP ke HTTPS (skip kalau Nginx/Cloudflare kirim X-Forwarded-Proto=https,
+  # karena %{HTTPS} di Apache selalu off di belakang reverse-proxy SSL-terminator)
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
   RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
   # Flutter web SPA routing - arahkan semua ke index.html
@@ -60,6 +63,36 @@
   # NO CACHE for HTML and JSON (always fresh for updates)
   ExpiresByType text/html "access plus 0 seconds"
   ExpiresByType application/json "access plus 0 seconds"
+</IfModule>
+
+# ==========================================================
+# JANGAN CACHE entry point Flutter web
+# ==========================================================
+# CATATAN PENTING: blok ini TIDAK menyelesaikan masalah cache di produksi.
+#
+# nginx (template Hestia) melayani file statis LANGSUNG DARI DISK dengan
+# `expires max`, tanpa meneruskan ke Apache -- jadi .htaccess tidak pernah
+# dibaca untuk berkas-berkas ini. Diuji 8 Sep 2026: perbaikan versi pertama
+# ditaruh di sini, di-deploy, dan header tetap max-age=315360000.
+#
+# Perbaikan yang SEBENARNYA bekerja ada di sisi server:
+#   /home/hestiaadmin/conf/web/walsan.syathiby.id/nginx.ssl.conf_flutter_cache
+# (lihat AGENTS.md Section 9.10 bagian "AKAR MASALAH CACHE FLUTTER WEB").
+#
+# Blok ini tetap dipertahankan sebagai jaring pengaman: kalau suatu saat berkas
+# ini dilayani Apache (hosting lain, konfigurasi nginx berubah, atau dijalankan
+# di lokal), aturannya sudah benar. Posisinya SETELAH mod_expires memang wajib
+# -- mod_expires menulis Cache-Control belakangan dan akan menimpanya.
+#
+# main.dart.js, flutter_service_worker.js, flutter_bootstrap.js, dan flutter.js
+# TIDAK punya hash di nama file (beda dengan aset di assets/ dan canvaskit/),
+# jadi aturan "1 year" di atas mengunci pengguna di build LAMA.
+<IfModule mod_headers.c>
+  <FilesMatch "^(main\.dart\.js|flutter_service_worker\.js|flutter_bootstrap\.js|flutter\.js)$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+    Header set Pragma "no-cache"
+    Header set Expires "0"
+  </FilesMatch>
 </IfModule>
 
 # ==========================================================
