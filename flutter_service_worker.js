@@ -25,7 +25,8 @@ const RESOURCES = {"assets/AssetManifest.bin": "317c9988e6b3c7becbd74d3945aeda10
 "assets/assets/images/syathiby_splash_1152.png": "434c2d921552430e51903fe5f040325c",
 "assets/assets/json/evening_dhikr.json": "f68bac5c12045ad88467061a93bce516",
 "assets/assets/json/morning_dhikr.json": "2a823eca2a856817eddd863843b0a8f7",
-"assets/assets/muslim_core.json": "88b9c14f47073918b655d1e3a12d77c3",
+"assets/assets/muslim_core.json": "aed9dee5d970b63439c9f04e9b1d4d74",
+"assets/assets/version.json": "bf830cca5bd90218ea5e27f2c17b877b",
 "assets/FontManifest.json": "853b0b333e56fabf729df5c0d7e7e5a3",
 "assets/fonts/MaterialIcons-Regular-0c040adb.otf": "0c040adb5ed1a2168bd8060b372e3253",
 "assets/fonts/MaterialIcons-Regular-0c040adb.otf": "0c040adb5ed1a2168bd8060b372e3253",
@@ -56,14 +57,14 @@ const RESOURCES = {"assets/AssetManifest.bin": "317c9988e6b3c7becbd74d3945aeda10
 "favicon.png": "434c2d921552430e51903fe5f040325c",
 "firebase-messaging-sw.js": "76b12e68c5dbaac90158ac10ced6f250",
 "flutter.js": "f393d3c16b631f36852323de8e583132",
-"flutter_bootstrap.js": "a7a720f863b349f111c30672466cdf4c",
+"flutter_bootstrap.js": "0398724357e5afc9685d1891a84d7069",
 "htaccess": "f4ca6ef9d21a62b45ad95901ea775d7d",
 "icons/Icon-192.png": "434c2d921552430e51903fe5f040325c",
 "icons/Icon-512.png": "434c2d921552430e51903fe5f040325c",
 "icons/Icon-maskable-192.png": "434c2d921552430e51903fe5f040325c",
 "icons/Icon-maskable-512.png": "434c2d921552430e51903fe5f040325c",
-"index.html": "927ec78e54b1d1dc37bbed8dc79c2120",
-"/": "927ec78e54b1d1dc37bbed8dc79c2120",
+"index.html": "af1166b337f93de431ea88a228eb543f",
+"/": "af1166b337f93de431ea88a228eb543f",
 "main.dart.js": "9a7b0a9c7648ee033fb6f8f226124b1d",
 "manifest.json": "82798902cb6d8b2f3fbc1172e84bce5b",
 "privacy-policy.html": "7131ef20679a9f46a9ef3dbebc4d40eb",
@@ -75,7 +76,7 @@ const RESOURCES = {"assets/AssetManifest.bin": "317c9988e6b3c7becbd74d3945aeda10
 "splash/img/light-2x.png": "b7199cbbc280c63d2abd151d12504559",
 "splash/img/light-3x.png": "ac936a6b187f6edbbe04c0e0f9344d11",
 "splash/img/light-4x.png": "3593c40aa4dd3e248ff34553cc2fc43a",
-"version.json": "bf830cca5bd90218ea5e27f2c17b877b"};
+"version.json": "c3e7b3d80f1acfe634db07c708539fc4"};
 // The application shell files that are downloaded before a service worker can
 // start.
 const CORE = ["main.dart.js",
